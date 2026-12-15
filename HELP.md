@@ -1,0 +1,74 @@
+# Castvine help
+
+[Back to the download page](README.md)
+
+## What the dashboard tells you
+
+**At the top**
+
+- **Waiting for OBS:** Castvine is ready. Press Start Streaming in OBS.
+- **OBS is sending:** your stream is reaching Castvine. It shows the speed and how long you've been live.
+- **ON AIR / OFF AIR:** ON AIR means at least one platform is getting your stream.
+
+**On each platform's card**
+
+- **Ready:** connected and switched on. It goes live when you do.
+- **Connecting:** Castvine is reaching the platform.
+- **Sending:** you're live there.
+- **Trying again in … s:** the platform dropped or turned the stream away. Castvine tries again on its own, sooner at
+  first, then every 30 seconds. The others keep going.
+- **Off:** you switched it off. It won't get your next stream. Switch it back on any time.
+- **Not set up yet:** press **Settings** on the card to connect it.
+
+## A platform keeps saying "Trying again"
+
+- **Your key may have changed.** Platforms sometimes make a new stream key (on Rumble, pressing the circle arrows beside
+  the key does this). Press **Settings** on the card and paste the new key. For Twitch, sign in again.
+- **YouTube, a new channel:** YouTube makes a new channel wait up to 24 hours before its first live stream.
+- **Rumble and X need one more press every stream.** After you start streaming, press **Start stream** in Rumble
+  Studio, and **New Livestream**, then **Go Live**, in X's Live Studio. Castvine reminds you on the card.
+- The **What's happened** list on the dashboard says what went wrong and when.
+
+## OBS isn't reaching Castvine
+
+- Open **Streaming Apps** in Castvine and check the OBS profile you stream with is set up. If it isn't, press
+  **Set up OBS for me**.
+- In OBS, make sure you're on that same profile (OBS's **Profile** menu).
+- If Castvine says OBS's remote control is off, close OBS and press the button again. Castvine then changes the
+  setting with OBS closed.
+
+## Streamlabs Desktop and other apps
+
+Castvine can't change Streamlabs' settings for you, so it gives you two lines to paste instead. Open **Streaming Apps**,
+pick your app, and follow the steps there. The lines only work on your own PC.
+
+## Closing the window vs. Quit
+
+- **Closing Castvine's window** doesn't stop anything. Castvine keeps sending from the tray (the icon by the clock).
+- **Quit** is in the tray icon's menu. If you're live, Castvine asks first, because quitting stops your stream on every
+  platform.
+- While you're live, Castvine keeps your PC from going to sleep.
+
+## Your keys and privacy
+
+- Your stream keys are kept in Windows' own Credential Manager, on your PC. Castvine only ever shows their last four
+  characters.
+- Castvine has no account. Each key only goes to its own platform. Besides the platforms, the only place Castvine
+  contacts is GitHub, to check for updates.
+
+## Undo the OBS change
+
+Open **Streaming Apps** and press **Undo**. OBS goes back to exactly how it was. OBS must not be streaming at the time.
+
+## Uninstall
+
+Windows **Settings → Apps → Installed apps → Castvine → Uninstall**.
+
+- Uninstalling puts your OBS back how it was, and stops Castvine starting with Windows.
+- Tick **Also delete my saved keys and settings** to remove those too. Left unticked, they stay, ready if you install
+  Castvine again.
+
+## Report a problem
+
+Email **sibeypng@gmail.com** with what happened, what Castvine showed (a screenshot helps), and which platforms you
+stream to. Never send your stream keys.
