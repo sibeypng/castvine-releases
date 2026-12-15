@@ -11,7 +11,7 @@ Free. No account, no servers to set up, no monthly fee.</p>
 **[Download Castvine for Windows](https://github.com/sibeypng/castvine-releases/releases/latest)**
 
 On that page, under **Assets**, click the file that ends in **`_x64-setup.exe`**. That's the only one you need: the
-other files are for Castvine's own updates.
+other files are for Castvine's own updates. Ignore the two "Source code" files: GitHub adds them by itself.
 
 You need Windows 10 or 11 (64-bit), and OBS Studio or Streamlabs Desktop.
 
@@ -20,8 +20,11 @@ You need Windows 10 or 11 (64-bit), and OBS Studio or Streamlabs Desktop.
 Castvine isn't signed with a paid certificate yet, so Windows doesn't know who made it and shows a warning the first
 time:
 
-1. **Your browser** may say the file "isn't commonly downloaded". Choose **Keep**.
+1. **Your browser** may say the file "isn't commonly downloaded". Choose **Keep**. In Edge it's under the three dots
+   beside the file.
 2. **"Windows protected your PC"** appears when you open it. Click **More info**, then **Run anyway**.
+3. If Windows says **Smart App Control** blocked it, there is no "Run anyway". Castvine isn't signed yet, so it only
+   runs with Smart App Control turned off (Windows Security, App & browser control). That's your choice to make.
 
 After that, it installs like any other app. No admin password is needed: it installs just for you.
 
