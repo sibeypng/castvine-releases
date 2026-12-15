@@ -2,6 +2,8 @@
 
 [Back to the download page](README.md)
 
+The same help is inside Castvine too: **Help** in the side bar.
+
 ## What the dashboard tells you
 
 **At the top**
@@ -72,3 +74,7 @@ Windows **Settings → Apps → Installed apps → Castvine → Uninstall**.
 
 Email **sibeypng@gmail.com** with what happened, what Castvine showed (a screenshot helps), and which platforms you
 stream to. Never send your stream keys.
+
+**Attach a report:** in Castvine, open **Help → Report a problem** and press **Save a report**. It saves one text file
+on your Desktop with your Castvine and Windows versions, which platforms are set up, and Castvine's recent log, and
+File Explorer opens with it selected. Your stream keys are blanked out. Attach that file to your email.
