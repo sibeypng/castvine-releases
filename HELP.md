@@ -8,7 +8,7 @@ The same help is inside Castvine too: **Help** in the side bar.
 
 **At the top**
 
-- **Waiting for OBS:** Castvine is ready. Press Start Streaming in OBS.
+- **Waiting for OBS:** Castvine is ready. Press Start Streaming in OBS. (If you picked another app in Setup, Castvine shows its name here instead of OBS.)
 - **OBS is sending:** your stream is reaching Castvine. It shows the speed and how long you've been live.
 - **ON AIR / OFF AIR:** ON AIR means at least one platform is getting your stream.
 
@@ -19,7 +19,7 @@ The same help is inside Castvine too: **Help** in the side bar.
 - **Sending:** you're live there.
 - **Trying again in … s:** the platform dropped or turned the stream away. Castvine tries again on its own, sooner at
   first, then every 30 seconds. The others keep going.
-- **Off:** you switched it off. It won't get your next stream. Switch it back on any time.
+- **Off:** you switched it off, so it isn't getting your stream. The switch works right away, even while you're live: off stops that platform at once (Castvine asks first), and on starts it.
 - **Not set up yet:** press **Settings** on the card to connect it.
 
 ## A platform keeps saying "Trying again"
@@ -60,13 +60,15 @@ pick your app, and follow the steps there. The lines only work on your own PC.
 
 ## Undo the OBS change
 
-Open **Streaming Apps** and press **Undo**. OBS goes back to exactly how it was. OBS must not be streaming at the time.
+Open **Streaming Apps** and press **Undo**. OBS goes back to how it was. If OBS is streaming or recording, stop it first. Close OBS
+first if you can: while OBS is open, its remote control stays on.
 
 ## Uninstall
 
-Windows **Settings → Apps → Installed apps → Castvine → Uninstall**.
+Windows **Settings → Apps → Installed apps** (on Windows 10: **Apps & features**) **→ Castvine → Uninstall**.
 
-- Uninstalling puts your OBS back how it was, and stops Castvine starting with Windows.
+- Uninstalling puts your OBS back how it was, and stops Castvine starting with Windows. Close OBS first, so
+  its remote control can be switched off too.
 - Tick **Also delete my saved keys and settings** to remove those too. Left unticked, they stay, ready if you install
   Castvine again.
 
