@@ -31,6 +31,20 @@ The same help is inside Castvine too: **Help** in the side bar.
   Studio, and **New Livestream**, then **Go Live**, in X's Live Studio. Castvine reminds you on the card.
 - The **What's happened** list on the dashboard says what went wrong and when.
 
+## YouTube says "Preparing stream" and never goes live
+
+- **Check Stream health in YouTube Studio first.** If it says Excellent or Good, YouTube is getting your stream from
+  Castvine, and the stream itself is fine.
+- **After a drop, YouTube can get stuck.** When your stream drops and comes back, YouTube ends the broadcast you were
+  on and starts a new one. Sometimes the new one stays on "Preparing stream", even with Auto-start on.
+- **The fix:** on YouTube's card in Castvine, switch YouTube **off** (Castvine asks first), wait about **20 seconds**,
+  then switch it back **on**. YouTube gets a fresh start and the broadcast goes live. Your other platforms keep going
+  the whole time.
+- **Still stuck a minute later?** Stop streaming in OBS, wait a few seconds, and start again. Every platform blips
+  for a few seconds.
+- **After the fix, your YouTube stream is a new video.** The part before the drop stays as its own video on your
+  channel.
+
 ## OBS isn't reaching Castvine
 
 - Open **Streaming Apps** in Castvine and check the OBS profile you stream with is set up. If it isn't, press
