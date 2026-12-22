@@ -47,6 +47,8 @@ The same help is inside Castvine too: **Help** in the side bar.
 
 ## OBS isn't reaching Castvine
 
+- **Is Castvine running?** It has to be running before you press Start Streaming. Look for its icon in the tray by
+  the clock. To have it ready every time, switch on **Start Castvine with Windows** in Settings.
 - Open **Streaming Apps** in Castvine and check the OBS profile you stream with is set up. If it isn't, press
   **Set up OBS for me**.
 - In OBS, make sure you're on that same profile (OBS's **Profile** menu).
