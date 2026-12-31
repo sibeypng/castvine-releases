@@ -20,15 +20,16 @@ The same help is inside Castvine too: **Help** in the side bar.
 - **Trying again in … s:** the platform dropped or turned the stream away. Castvine tries again on its own, sooner at
   first, then every 30 seconds. The others keep going.
 - **Off:** you switched it off, so it isn't getting your stream. The switch works right away, even while you're live: off stops that platform at once (Castvine asks first), and on starts it.
-- **Not set up yet:** press **Settings** on the card to connect it.
+- **Not set up yet:** press the gear on the card to connect it.
 
 ## A platform keeps saying "Trying again"
 
 - **Your key may have changed.** Platforms sometimes make a new stream key (on Rumble, pressing the circle arrows beside
-  the key does this). Press **Settings** on the card and paste the new key. For Twitch, sign in again.
+  the key does this). Press the gear on the card and paste the new key. For Twitch, sign in again.
 - **YouTube, a new channel:** YouTube makes a new channel wait up to 24 hours before its first live stream.
-- **Rumble and X need one more press every stream.** After you start streaming, press **Start stream** in Rumble
-  Studio, and **New Livestream**, then **Go Live**, in X's Live Studio. Castvine reminds you on the card.
+- **Rumble, X and Facebook need one more press every stream.** After you start streaming, press **Start stream** in
+  Rumble Studio; **New Livestream**, then **Go Live**, in X's Live Studio; and **Go live now** on Facebook's live
+  page. Castvine reminds you on the card.
 - The **What's happened** list on the dashboard says what went wrong and when.
 
 ## YouTube says "Preparing stream" and never goes live

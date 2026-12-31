@@ -1,7 +1,7 @@
 <p align="center"><img src="logo.png" width="96" alt="Castvine"></p>
 
 <h1 align="center">Castvine</h1>
-<p align="center"><b>Stream once. Go live on Twitch, YouTube, Kick, Rumble and X at the same time.</b><br>
+<p align="center"><b>Stream once. Go live on Twitch, YouTube, Kick, Rumble, X, Feednom and Facebook at the same time.</b><br>
 Free. No account, no servers to set up, no monthly fee.</p>
 
 ---
@@ -31,7 +31,7 @@ After that, it installs like any other app. No admin password is needed: it inst
 ## What it does
 
 - **Set up once.** Pick your platforms and connect each one. Twitch is a sign-in; for the others you copy a stream key
-  (and for Kick and X, an address) from the site. Castvine shows you where.
+  (and for Kick, X, Feednom and Facebook, an address) from the site. Castvine shows you where.
 - **Sets up OBS for you.** It changes where the OBS profile you pick sends your stream: to Castvine, which sends it on
   to all your platforms. Your scenes, sources and other settings stay the same. If OBS's remote control is off,
   Castvine also switches it on, with a password, so it can update OBS while OBS is open.
